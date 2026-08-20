@@ -1,0 +1,100 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+  align-items: start;
+}
+
+.bioCol p {
+  color: var(--text-muted);
+  margin-bottom: 1.1rem;
+  max-width: 560px;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.pillar {
+  padding: 1.5rem;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pillar:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+}
+
+.pillarIcon {
+  font-size: 1.3rem;
+  color: var(--primary-light);
+  margin-bottom: 0.85rem;
+}
+
+.pillar h4 {
+  font-size: 0.98rem;
+  margin-bottom: 0.4rem;
+}
+
+.pillar p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.statCard {
+  padding: 1.6rem 1.4rem;
+}
+
+.statIcon {
+  font-size: 1.2rem;
+  color: var(--primary-light);
+  margin-bottom: 0.9rem;
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.statLabel {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .statCard {
+    padding: 1.2rem 1rem;
+  }
+
+  .statValue {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,200 @@
+.banner {
+  position: relative;
+  height: 42vh;
+  min-height: 280px;
+  margin-top: 76px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.bannerOverlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(8, 8, 15, 0.9), transparent 70%);
+}
+
+.bannerIcon {
+  font-size: 5rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.head {
+  padding-top: 3rem;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.back:hover {
+  color: var(--text);
+}
+
+.title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0.75rem 0 0.5rem;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 640px;
+  margin-bottom: 2rem;
+}
+
+.ctaRow {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 3rem;
+  margin-top: 3.5rem;
+  padding-bottom: 2rem;
+}
+
+.main h2 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  margin-bottom: 0.85rem;
+  margin-top: 2.2rem;
+}
+
+.main h2:first-child {
+  margin-top: 0;
+}
+
+.main > p {
+  color: var(--text-muted);
+  max-width: 640px;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  list-style: none;
+}
+
+.highlights li {
+  display: flex;
+  gap: 0.75rem;
+  color: var(--text-muted);
+  max-width: 620px;
+}
+
+.highlights li svg {
+  color: var(--primary-light);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.companion {
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+}
+
+.companionLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary-light);
+  margin-bottom: 0.5rem;
+}
+
+.companion h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.companion > p {
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  max-width: 520px;
+}
+
+.sidebar {
+  align-self: start;
+  padding: 1.75rem;
+  position: sticky;
+  top: 100px;
+}
+
+.sidebarLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  margin-bottom: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.sidebarLabel:first-child {
+  margin-top: 0;
+}
+
+.techList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.year {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+}
+
+.nextUp {
+  padding: 3rem 0 5rem;
+}
+
+.nextCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--card);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.nextCard:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+}
+
+.nextCard span {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.nextCard strong {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+}
+
+@media (max-width: 900px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+}
